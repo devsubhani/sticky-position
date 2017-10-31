@@ -1,2 +1,4 @@
 node_modules/*
 test/*
+config.bat
+node_modules
